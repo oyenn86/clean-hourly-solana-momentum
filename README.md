@@ -1,6 +1,10 @@
 # clean-hourly-solana-momentum
 
 [![make.fun · u-luna-dev-clean-hourly-solana-06360413](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/oyenn86/clean-hourly-solana-momentum/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/oyenn86/clean-hourly-solana-momentum/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+
+
 
 Deterministic hourly paper-trading bot for make.fun's `solana-bars-1h`
 benchmark. It ranks FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH and WIF by a
